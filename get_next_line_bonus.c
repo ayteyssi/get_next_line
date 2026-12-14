@@ -6,7 +6,7 @@
 /*   By: ayteyssi <ayteyssi@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/12/04 10:27:15 by ayteyssi          #+#    #+#             */
-/*   Updated: 2025/12/10 13:22:18 by ayteyssi         ###   ########.fr       */
+/*   Updated: 2026/01/08 17:47:34 by ayteyssi         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -87,6 +87,8 @@ char	*get_next_line(int fd)
 	static char	buff[1024][BUFFER_SIZE + 1];
 	char		*line;
 
+	if (BUFFER_SIZE < 1)
+		return (NULL);
 	line = NULL;
 	if (fd < 0 || gnl_strlen(buff[fd]) != 0)
 	{

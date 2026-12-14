@@ -109,6 +109,7 @@ Example :
 ```C
 #include "get_next_line.h"
 #include <fcntl.h>
+#include <stdio.h>
 
 int main(void)
 {
@@ -116,6 +117,7 @@ int main(void)
     char	*line;
 
 	line = get_next_line(fd);
+	printf("%s", line);
     while (line != NULL)
     {
 		line = get_next_line(fd);
